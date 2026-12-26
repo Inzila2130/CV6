@@ -25,13 +25,19 @@ To extract RGB channels, analyse their mean intensity, reconstruct the original 
 11. Detected pixel analysis.
 
 ## Dataset
+The practical uses five images:
+
 - `01_cat.png`
-- `02_grass.png`
+- `02_grass.png` – Grayscale image, analysed separately.
 - `03_chelsea.png`
+- `04_vegetation.png`
+- `05_greenbottle.png`
+
+The four colour images are used for RGB channel extraction and RGB/HSV segmentation. The grayscale grass image is used for separate intensity analysis.
 
 ## How to Run
 1. Open `P2_RGB_Channel_Extraction.ipynb` in Google Colab.
-2. Upload `P02_images.zip`.
+2. Upload the `P02_images.zip` dataset when prompted.
 3. Run all notebook cells in sequence.
 
 ## Expected Results
@@ -40,4 +46,8 @@ To extract RGB channels, analyse their mean intensity, reconstruct the original 
 - RGB histograms.
 - Reconstructed images.
 - RGB and HSV segmentation masks.
+- Threshold and lighting experiment results.
 - Comparison tables and observations.
+
+## Conclusion
+This practical demonstrates RGB channel extraction, image reconstruction and green colour segmentation using RGB and HSV colour spaces. It also explores how threshold values and lighting conditions affect segmentation results.
