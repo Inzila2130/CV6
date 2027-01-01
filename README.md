@@ -27,10 +27,10 @@ All notebooks are named according to the required format:
 
 | Practical | Title                                                      | Deadline     | Status       |
 |-----------|------------------------------------------------------------|--------------|--------------|
-| 1         | Grayscale Image Conversion and Analysis                    | 26/12/2026   | Completed  |
-| 2         | RGB Channel Extraction and Visualization                   | 26/12/2026   | Completed      |
-| 3         | Image Negative and Binary Thresholding                     | -            | Pending      |
-| 4         | Geometric Image Transformations                            | -            | Pending      |
+| 1         | Grayscale Image Conversion and Analysis                    | 26/12/2026   | Completed    |
+| 2         | RGB Channel Extraction and Visualization                   | 26/12/2026   | Completed    |
+| 3         | Image Negative and Binary Thresholding                     | 30/12/2026   | Completed    |
+| 4         | Geometric Image Transformations                            | 30/12/2026   | Completed    |
 | 5         | Fourier Transform and Magnitude Spectrum Visualization     | -            | Pending      |
 | 6         | Image Reconstruction Using Inverse Fourier Transform       | -            | Pending      |
 | 7         | Frequency-Domain Image Filtering (Low-Pass and High-Pass)  | -            | Pending      |
